@@ -1,10 +1,10 @@
 # Examples — the write-back loop artifacts
 
-| File | Appears in the article | What it shows |
-|------|------------------------|---------------|
-| `agent-write-contract.yaml` | Practical Walk-through (trimmed in the draft) | The validation contract: shape / authority / evidence, and `promote_versioned` on pass |
-| `landing-zone.sql` | Practical Walk-through | `bronze.agent_writes` receiving-desk DDL for **Databricks SQL / Delta** |
-| `landing-zone.sqlite.sql` | — | Portable version of the same tables — runs anywhere, no Databricks needed |
+| File | What it shows |
+|------|---------------|
+| `agent-write-contract.yaml` | The validation contract: shape / authority / evidence, and `promote_versioned` on pass |
+| `landing-zone.sql` | `bronze.agent_writes` receiving-desk DDL for **Databricks SQL / Delta** |
+| `landing-zone.sqlite.sql` | Portable version of the same tables — runs anywhere, no Databricks needed |
 
 ## Running them
 
@@ -34,6 +34,6 @@ roll back) against Delta tables in a workspace.
 
 ## A note on the numbers
 
-The walk-through figures in the article (3 checks, 1 versioned history row, a 1-statement
+The walk-through figures (3 checks, 1 versioned history row, a 1-statement
 rollback) are produced by the demo and locked by its tests. The 14-minute promotion lag is a
 labelled synthetic stand-in for a scheduled job, not a benchmark.

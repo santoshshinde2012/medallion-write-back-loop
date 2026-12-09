@@ -1,4 +1,4 @@
-"""Turn outcomes into the text the article quotes."""
+"""Turn outcomes into the text the README quotes."""
 
 from __future__ import annotations
 

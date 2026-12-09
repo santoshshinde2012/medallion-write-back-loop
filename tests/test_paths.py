@@ -1,6 +1,6 @@
-"""Lock the article's receipts and the contract's promises.
+"""Lock the receipts and the contract's promises.
 
-The article quotes: 3 checks, one versioned history row, a one-statement rollback that
+The demo reports: 3 checks, one versioned history row, a one-statement rollback that
 restores FURNITURE, and an in-place path with nothing to roll back to. Each is asserted here.
 """
 
@@ -24,8 +24,8 @@ def run_paths(write: AgentWrite) -> list:
     return service.run(write)
 
 
-class TestArticleReceipts(unittest.TestCase):
-    """The numbers the article quotes."""
+class TestReceipts(unittest.TestCase):
+    """The numbers the demo reports."""
 
     def test_loop_runs_exactly_three_checks(self) -> None:
         _, loop = run_paths(SEGMENT_CORRECTION)

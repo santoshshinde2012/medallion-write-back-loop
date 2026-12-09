@@ -8,13 +8,9 @@ AI agents write — corrections, decisions, new records. This repo is the runnab
 trust through a contract, get promoted as *versioned* corrections, and roll back with one
 statement. A loop, not a ladder.
 
-Companion code for the article **[Medallion Architecture Has a Write-Back Problem](https://medium.com/@santosh-shinde/medallion-architecture-has-a-write-back-problem-525d088eeb0f)**
-(*Agents now write to your lakehouse, and nothing in Bronze, Silver, or Gold says where those
-writes belong. Four kinds, four homes.*).
-
 The engineered next version of
 [medallion-architecture-databrics](https://github.com/santoshshinde2012/medallion-architecture-databrics),
-the notebooks behind [Medallion Architecture: Principles and Practical Exploration](https://levelup.gitconnected.com/medallion-architecture-principles-and-practical-exploration-425834ae3bc7).
+the earlier medallion notebooks.
 
 ## The data is one you already have
 
@@ -104,7 +100,7 @@ src/medallion_write_back/
 ├── comparison_service.py   # orchestration only; proves the rollback
 ├── render.py               # the output this README quotes
 └── demo.py                 # composition root
-tests/                      # 15 tests: the article's receipts + the contract's promises
+tests/                      # 15 tests: the receipts + the contract's promises
 examples/                   # contract YAML + Databricks and portable DDL
 notebooks/                  # the same loop against Delta tables built from samples.tpch
 ```

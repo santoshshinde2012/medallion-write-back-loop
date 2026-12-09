@@ -48,7 +48,7 @@ class ValidationReport:
 
 @dataclass(frozen=True)
 class PathOutcome:
-    """What one write path left behind — the article's receipts."""
+    """What one write path left behind — the receipts."""
 
     label: str
     gold_segment_after_write: str
