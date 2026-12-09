@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Removed the GitHub Actions CI workflow and the Dependabot config, which only updated GitHub Actions.
+  The checks run locally with `./run_demo.sh`.
+
 ## 1.0.0 — 2026-08-26
 
 The article is live: **[Medallion Architecture Has a Write-Back Problem](https://medium.com/@santosh-shinde/medallion-architecture-has-a-write-back-problem-525d088eeb0f)**. This release marks the code that ships with it.
