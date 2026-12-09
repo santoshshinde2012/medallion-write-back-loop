@@ -9,7 +9,7 @@ proposed correction, validate it, promote it as a versioned row, then roll it ba
 property (set in the notebook) for the `DEFAULT` clauses; Unity Catalog if you add the
 `PRIMARY KEY` constraint from `examples/landing-zone.sql`.
 
-It is illustrative and not executed by CI — the tested implementation is
+It is illustrative and not run by the test suite — the tested implementation is
 `src/medallion_write_back/`, which runs the same loop on in-memory SQLite.
 
 This continues the notebooks-first heritage of the previous version of this repo,
