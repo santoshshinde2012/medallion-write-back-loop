@@ -7,7 +7,7 @@
 
 ## 1.0.0 — 2026-08-26
 
-The article is live: **[Medallion Architecture Has a Write-Back Problem](https://medium.com/@santosh-shinde/medallion-architecture-has-a-write-back-problem-525d088eeb0f)**. This release marks the code that ships with it.
+This release marks the first stable version of the code.
 
 - Rebuilt on the TPC-H customer shape (`samples.tpch.customer`, present in every Databricks
   workspace), so the column names in the demo are the ones a reader sees in their own workspace
@@ -26,7 +26,7 @@ The article is live: **[Medallion Architecture Has a Write-Back Problem](https:/
 
 ## 0.1.0 — 2026-08-25
 
-First public release: the runnable companion to the article, and the engineered next version of
+First public release: the runnable demo, and the engineered next version of
 [medallion-architecture-databrics](https://github.com/santoshshinde2012/medallion-architecture-databrics)
 (the 2025 notebooks) — same medallion, new direction: agents as *writers*.
 

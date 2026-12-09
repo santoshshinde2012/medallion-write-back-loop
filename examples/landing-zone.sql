@@ -1,4 +1,4 @@
--- bronze.agent_writes: the receiving desk for agent-proposed corrections (article 017).
+-- bronze.agent_writes: the receiving desk for agent-proposed corrections.
 -- Append-only in content: a proposed value is never edited — only `status` moves from
 -- 'pending' to 'promoted' or 'held'.
 --
@@ -15,7 +15,7 @@
 --   * Replace `bronze` and `silver` with your own catalog.schema qualifiers.
 --
 -- Prefer to try this with no Databricks at all? `landing-zone.sqlite.sql` is the portable
--- version, and this article's demo runs the whole loop on in-memory SQLite.
+-- version, and this repo's demo runs the whole loop on in-memory SQLite.
 
 CREATE TABLE IF NOT EXISTS bronze.agent_writes (
   write_id      STRING  NOT NULL,             -- idempotency key: replaying it is a no-op
