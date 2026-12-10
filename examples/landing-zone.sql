@@ -1,5 +1,5 @@
 -- bronze.agent_writes: the receiving desk for agent-proposed corrections.
--- Append-only in content: a proposed value is never edited — only `status` moves from
+-- Append-only in content: a proposed value is never edited: only `status` moves from
 -- 'pending' to 'promoted' or 'held'.
 --
 -- The customer shape matches Databricks' built-in sample, so you can try this on real data:
@@ -55,5 +55,5 @@ TBLPROPERTIES ('delta.feature.allowColumnDefaults' = 'supported');
 --               WHERE column_name = 'c_mktsegment' AND active
 --               GROUP BY c_custkey) x  ON c.c_custkey = x.c_custkey;
 --
--- Rollback is one statement against that history — that is the point:
+-- Rollback is one statement against that history: that is the point:
 --   UPDATE silver.customer_corrections SET active = false WHERE write_id = '...';

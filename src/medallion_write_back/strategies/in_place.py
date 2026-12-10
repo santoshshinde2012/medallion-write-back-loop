@@ -14,7 +14,7 @@ class CustomerNotFoundError(LookupError):
 
 @dataclass(frozen=True)
 class InPlaceUpdateStrategy:
-    """No landing zone, no checks, no history — and nothing to roll back to."""
+    """No landing zone, no checks, no history, and nothing to roll back to."""
 
     label: str = "In-place UPDATE against Gold (no loop)"
 

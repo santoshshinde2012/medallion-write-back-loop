@@ -1,4 +1,4 @@
--- Portable (SQLite) version of the receiving desk — runs anywhere, no Databricks needed.
+-- Portable (SQLite) version of the receiving desk: runs anywhere, no Databricks needed.
 -- Verified with: sqlite3 :memory: < landing-zone.sqlite.sql
 -- The Databricks-flavoured original is landing-zone.sql; this is the same shape the demo builds.
 

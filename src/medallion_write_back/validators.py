@@ -1,4 +1,4 @@
-"""The write contract\'s three checks — the YAML twin lives in ../examples/."""
+"""The write contract\'s three checks: the YAML twin lives in ../examples/."""
 
 from __future__ import annotations
 
@@ -24,7 +24,7 @@ class ShapeValidator:
 
 @dataclass(frozen=True)
 class AuthorityValidator:
-    """This agent may propose segment changes — never apply them."""
+    """This agent may propose segment changes: never apply them."""
 
     name: str = "authority"
 
@@ -38,8 +38,8 @@ class AuthorityValidator:
 class EvidenceValidator:
     """The claim must cite a queryable source and match the Gold the loop actually serves.
 
-    The fresh read compares against `rebuild_gold_segment` — the base row overlaid by any
-    active correction — not the raw base row. Comparing against the base would let a write
+    The fresh read compares against `rebuild_gold_segment` (the base row overlaid by any
+    active correction), not the raw base row. Comparing against the base would let a write
     built on a stale read pass after an earlier correction had already moved the value.
     """
 

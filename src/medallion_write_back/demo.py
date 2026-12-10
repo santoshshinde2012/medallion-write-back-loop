@@ -1,4 +1,4 @@
-"""Composition root — the walk-through, run end to end."""
+"""Composition root: the walk-through, run end to end."""
 
 from __future__ import annotations
 
