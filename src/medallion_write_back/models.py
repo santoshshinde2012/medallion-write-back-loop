@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 
 @dataclass(frozen=True)
 class AgentWrite:
-    """One proposed correction from an agent — a row for bronze.agent_writes.
+    """One proposed correction from an agent: a row for bronze.agent_writes.
 
     Mirrors the shape of Databricks' built-in `samples.tpch.customer`, so the
     column names here are the ones a reader sees in their own workspace.
@@ -42,13 +42,13 @@ class ValidationReport:
 
     @property
     def passed(self) -> bool:
-        """An empty contract must never pass — a mis-wired validator list fails closed."""
+        """An empty contract must never pass: a mis-wired validator list fails closed."""
         return bool(self.results) and all(r.ok for r in self.results)
 
 
 @dataclass(frozen=True)
 class PathOutcome:
-    """What one write path left behind — the receipts."""
+    """What one write path left behind: the receipts."""
 
     label: str
     gold_segment_after_write: str

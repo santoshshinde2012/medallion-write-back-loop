@@ -19,7 +19,7 @@ class WriteBackLoopStrategy:
     label: str = "Write-back loop (land -> validate -> promote versioned)"
 
     def apply(self, conn: sqlite3.Connection, write: AgentWrite) -> PathOutcome:
-        # 1. LAND — append-only, attributed, replayable. A replayed write_id is a no-op,
+        # 1. LAND: append-only, attributed, replayable. A replayed write_id is a no-op,
         #    so re-running the agent cannot crash or double-post.
         cur = conn.execute(
             """INSERT INTO bronze_agent_writes
@@ -41,7 +41,7 @@ class WriteBackLoopStrategy:
         if replayed:
             return self._outcome_for_existing(conn, write)
 
-        # 2. VALIDATE — trust is earned, not asserted by the writer.
+        # 2. VALIDATE: trust is earned, not asserted by the writer.
         report = ValidationReport(tuple(v.check(conn, write) for v in self.validators))
         status = "promoted" if report.passed else "held"
         conn.execute(
@@ -49,7 +49,7 @@ class WriteBackLoopStrategy:
             (status, write.write_id),
         )
 
-        # 3. PROMOTE — a versioned correction; the old value is superseded, never overwritten.
+        # 3. PROMOTE: a versioned correction; the old value is superseded, never overwritten.
         if report.passed:
             conn.execute(
                 """INSERT INTO silver_customer_corrections

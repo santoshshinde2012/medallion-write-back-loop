@@ -6,7 +6,7 @@ target: gold.customers.c_mktsegment      # the column the correction is about
 promote_via: silver.customer_corrections # promotions land here as versioned rows, never in place
 writers:
   - segment-agent            # agent service principals allowed to PROPOSE
-authority: propose           # propose | apply — agents propose; a governed job applies
+authority: propose           # propose | apply: agents propose; a governed job applies
 landing:
   table: bronze.agent_writes # append-only; agents have INSERT here and nowhere else
   required_columns: [write_id, agent_id, ts, c_custkey, column_name, old_value, new_value, evidence_ref]

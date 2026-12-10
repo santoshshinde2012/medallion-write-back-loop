@@ -9,7 +9,7 @@
 # MAGIC **versioned** correction → rebuild Gold → roll back with one statement.
 # MAGIC
 # MAGIC **Requirements:** Databricks Runtime 11.3 LTS+ for column `DEFAULT` values, and the
-# MAGIC `delta.feature.allowColumnDefaults` table property (set below) — without it the CREATE
+# MAGIC `delta.feature.allowColumnDefaults` table property (set below): without it the CREATE
 # MAGIC fails with `[WRONG_COLUMN_DEFAULTS_FOR_DELTA_FEATURE_NOT_ENABLED]`. Run the cells in order.
 
 # COMMAND ----------
@@ -48,7 +48,7 @@
 
 # COMMAND ----------
 # MAGIC %md
-# MAGIC ## 1. LAND — the agent proposes; it never touches Silver or Gold directly
+# MAGIC ## 1. LAND: the agent proposes; it never touches Silver or Gold directly
 # MAGIC
 # MAGIC Pick a customer that exists in the slice above and use its real current segment as
 # MAGIC `old_value`, so the fresh-read check has something true to compare against.
@@ -68,7 +68,7 @@
 
 # COMMAND ----------
 # MAGIC %md
-# MAGIC ## 2. VALIDATE — shape, authority, evidence (including the fresh read)
+# MAGIC ## 2. VALIDATE: shape, authority, evidence (including the fresh read)
 
 # COMMAND ----------
 # MAGIC %sql
@@ -86,7 +86,7 @@
 
 # COMMAND ----------
 # MAGIC %md
-# MAGIC ## 3. PROMOTE — a versioned correction, and Gold rebuilt as a view
+# MAGIC ## 3. PROMOTE: a versioned correction, and Gold rebuilt as a view
 
 # COMMAND ----------
 # MAGIC %sql
@@ -112,7 +112,7 @@
 
 # COMMAND ----------
 # MAGIC %md
-# MAGIC ## 4. ROLL BACK — one statement against the versioned history
+# MAGIC ## 4. ROLL BACK: one statement against the versioned history
 
 # COMMAND ----------
 # MAGIC %sql

@@ -3,7 +3,7 @@
 **Where agent-written data lands in a medallion lakehouse.**
 
 The medallion architecture was drawn with one unstated assumption: *the reader never writes.*
-AI agents write — corrections, decisions, new records. This repo is the runnable answer:
+AI agents write: corrections, decisions, new records. This repo is the runnable answer:
 **treat the agent as a source system.** Its writes land in an append-only receiving desk, earn
 trust through a contract, get promoted as *versioned* corrections, and roll back with one
 statement. A loop, not a ladder.
@@ -20,14 +20,14 @@ The customer table matches Databricks' built-in sample, so nothing here is inven
 SELECT c_custkey, c_name, c_mktsegment FROM samples.tpch.customer LIMIT 5
 ```
 
-Every row carries a `c_mktsegment` — AUTOMOBILE, BUILDING, FURNITURE, HOUSEHOLD, MACHINERY.
+Every row carries a `c_mktsegment`: AUTOMOBILE, BUILDING, FURNITURE, HOUSEHOLD, MACHINERY.
 The demo's scenario: an agent reads customer 412445, sees `FURNITURE`, checks the account's order
 history, and proposes `BUILDING`. Where should that proposal land?
 
 ## Quick start
 
 Requires Python 3.10+ available as `python3` (set `PYTHON=python` if yours is named differently).
-**No dependencies** — standard library only (`sqlite3`, `unittest`).
+**No dependencies**: standard library only (`sqlite3`, `unittest`).
 
 ```bash
 git clone https://github.com/santoshshinde2012/medallion-write-back-loop.git
@@ -35,7 +35,7 @@ cd medallion-write-back-loop
 ./run_demo.sh
 ```
 
-Or install it. Use a virtual environment — a system Python on macOS/Homebrew, Debian or Fedora
+Or install it. Use a virtual environment: a system Python on macOS/Homebrew, Debian or Fedora
 refuses a bare `pip install` with `error: externally-managed-environment` (PEP 668):
 
 ```bash
@@ -121,7 +121,7 @@ pip install ruff mypy
 ruff check . && ruff format --check . && mypy && ./run_demo.sh
 ```
 
-MIT — see [LICENSE](LICENSE).
+MIT: see [LICENSE](LICENSE).
 
 ## Support
 
